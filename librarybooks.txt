@@ -1,0 +1,849 @@
+212
+1
+Dune
+Frank Herbert
+Science Fiction,Adventure
+2
+The Raconteur's Commonplace Book
+Kate Milford
+Mystery,Fantasy,Adventure,Storytelling
+3
+Goodnight Punpun
+Inio Asano
+Psychological Horror,Slice Of Life,Seinen,Japanese,Realistic Fiction
+4
+Hatchet
+Gary Paulsen
+Realistic Fiction,Adventure,Novel,Survival,American
+5
+If we were villains 
+M.L Rio
+Murder Mystery,Dark Academia,Thriller
+6
+Circe
+Madeline Miller
+Fantasy Fiction,Greek Mythology,Feminism,Immortality,Fate,Isolation
+7
+Wolf's Mouth
+John Smolens
+Historical Fiction,History
+8
+The Look
+Michelle Obama
+Fashion,Photography
+9
+Genius the game
+Leopoldo Gout
+Science Fiction
+10
+Pride and Prejudice
+Jane Austen
+Romance,Classic,Novel,Feminism,British
+11
+The Tale of Despereaux
+Kate DiCamillo
+Talking,Mouse,Rat,Princess
+12
+SQL Pocket Guide: A Guide to SQL Usage 4th Edition
+Alice Zhao
+SQL,Programming Language,Guide,Informational,Non-Fiction
+13
+Divided we Fall
+Trent Reedy
+Realistic Fiction,Civil War,Novel,American,War,Present Day
+14
+Ready Player One
+Ernest Cline
+Science Fiction
+15
+The Shining
+Stephen King 
+The Shining,Horror
+16
+The Odyssey
+Homer
+Epic Poetry,Greek Mythology,Hero's Journey,Hospitality,Cunning,Loyalty,Fate
+17
+Fourth Wing
+Rebecca Yarros 
+Romance,Fantasy,Dragons
+18
+Cats Cradle
+Kurt Vonnegut
+Satire,Novel,Science Fiction,American,Postmodernism
+19
+Illuminae
+Amie Kaufman and Jay Kristoff
+Science Fiction,Horror,Novel,Epistolary Novel
+20
+Jurassic Park
+Michael Crichton
+Science Fiction,Thriller,Novel,Film Adaptation
+21
+The Rule of Three
+Eric Walters (Walters, Eric) 
+Post Apocalyptic,Science Fiction,Suspense,Thriller
+22
+House of Leaves
+Mark Z. Danielewski
+Horror,Fiction,Mystery,Novel,Thriller,Contemporary
+23
+The Sun Also Rises
+Earnest Hemingway
+Expatriate,American,Classic
+24
+Catch-22
+Joseph Heller
+Satire,Historical Fiction,Dark Comedy,War Story
+25
+Between the World and Me
+Ta-Nehisi Coates
+Nonfiction,Biography,American History,Race
+26
+The Scarlet Letter
+Nathaniel Hawthorne
+American,Novel,Romance,Historical Fiction,Sin,Puritanism,Adultery,Gothic
+27
+The West Passage
+Jared Pechacek
+Fantasy,Dark Fantasy,Decay,Psuedo Apocalypse
+28
+Where the Red Fern Grows
+Wilson Rawls
+Fiction
+29
+Diary of a Wimpy Kid
+Jeff Kinney
+Children's Literature,Humor,Graphic Novel,School Life,Middle Grade,Friendship,Family,Coming Of Age,Diary,Comedy
+30
+My Side of the Mountain
+Jean Craighead George
+Novel,Adventure,Survival,Fiction,Independence
+31
+To kill a mockingbird 
+Harper Lee 
+Historical Fiction Novel
+32
+Six of Crows
+Leigh Bardugo
+Fantasy,Action,Heist,Criminals
+33
+Maximum Ride
+James Patterson
+Science Fiction,Action
+34
+The Novice 
+Taran Matharu
+Fantasy,Fiction,Novel,Adventure
+35
+Killing Floor
+Lee Child
+Thriller,Crime,Mystery,Jack Reacher,Crime Fiction
+36
+Don't let the Forest in
+CG Drews
+Horror,Fiction,Mystery,College,Romance,Monsters
+37
+The Outsiders
+S. E. Hinton
+Class Rivalry,Violence,And Finding Identity
+38
+A Storm of Swords
+George R R Martin
+Medieval Fantasy,Political Intrigue
+39
+86.0
+Asato Asato
+Science Fiction,Drama,Mecha,Romance
+40
+Iron Curtain The Crushing of Eastern Europe
+Anne Applebaum
+Non-fiction,USSR,Anti-communism
+41
+Lord of the Rings
+J.R.R Tolkien
+Fantasy,Trilogy,Middle Earth,British
+42
+Lessons In Chemistry 
+Bonnie Garmus
+Novel
+43
+House of Leaves
+Mark Z. Danielewski
+Science Fictions,Metanarrative,Confusing,Labrinyth,Psychological Horror
+44
+Fahrenheit 451
+Ray Bradbury
+Novel,Science Fiction,Dystopian Fiction,Political Fiction
+45
+Local Woman Missing
+Mary Kubica
+Thriller,Suspense,Mystery,Trauma,Psychological,Murder
+46
+Man in the moon
+William Joyce
+Myth,Children Book,Folklore,Pictures
+47
+Ready Player one
+Erbest Cline
+Science Fiction,Dystopian
+48
+Mistborn
+Brandon Sanderson
+Fantasy,Novel,Magic,Rebellion
+49
+1984.0
+George Orwell
+Dystopian,Totalitarian,Oppressive,Grim
+50
+Everything Is Tuberculosis
+John Green
+Medical History,Narrative Nonfiction,Memoir,Analysis
+51
+Mechanicum
+Graham McNeill
+Warhammer 40K,Science Fiction,Grimdark,Religion,War
+52
+Journey to the West
+Wu Cheng'en
+Fantasy,Adventure,Gods And Demons,Chinese
+53
+Omniscient Reader's Viewpoint
+Sing Shong
+Fantasy,Survival,Web Novel,Reincarnation
+54
+The Great Gatsby
+F. Scott Fitzgerald
+Literary Fiction,Novel,Romance,Mystery
+55
+Green eggs and ham
+Dr. Seuss
+Children's Literature,Rhyming,Early Readers,Friendship,Persuasion,Classic,Humor,Adventure,Imagination
+56
+Harry Potter and the Chamber of Secrets
+J K Rowling
+Fantasy,Magic,Adventure,Mystery,Friendship,Hogwarts,British
+57
+Hunger Games
+Suzanne Collins
+Science Fiction,Dystopian,Novel
+58
+Firekeeper's Daughter
+ Angeline Boulley
+Justice,Identity,Mystery,Fiction,Thriller
+59
+Catch-22
+Joseph Heller
+Satire,Comedy,War,Novel,American,WWII
+60
+Into the wild
+Jon Krakauer
+Non-Fiction
+61
+Of Mice and Men
+John Steinbeck
+Fiction,Friendship,American Dream,Power,And Weakness
+62
+Norse Mythology
+Neil Geiman
+Mythology,Fiction,Short Stories,Fantasy,Scandinavian,Novel
+63
+The Prophet
+Frank Peretti
+Realistic Fiction,Novel,Media,American
+64
+Steel heart
+Brandon Sanderson
+Science Fiction,Fantasy,Novel,Young Adult
+65
+Just Mercy
+Bryan Stevenson 
+Memoir,Legal Drama,Novel,Injustice,Redemption
+66
+House of Leaves
+Mark Z. Danielewski
+Fiction,Metafiction,Ergodic Literature,Horror,Dry Comedy,Spatial Fuckery
+67
+Allie and Bea
+Ryan Catherine Hyde
+Novel,Fiction
+68
+The Road
+Cormac McCarthy
+Fiction,Dystopian,Survival,Post Apocalyptic
+69
+Where Darkness Blooms
+Andrea Hannah
+Supernatural,Thriller,Novel
+70
+The Way Things Work: Newly Revised Edition
+David MacAulay
+Nonfiction
+71
+Fahrenheit 451
+Ray Bradbury
+Dystopian,Science Fiction,Censorship,Freedom Of Thought,Novel
+72
+Stoner
+John Williams
+Novel,American,Literature
+73
+Fear and Loathing in Las Vegas
+Hunter S. Thompson
+Gonzo Journalism,Counterculture,Satire,Psychedelic,American Dream
+74
+The Ocean At the End of The Lane
+Neil Gaiman
+Fantasy,Fiction,Paranormal
+75
+Harry Potter
+JK Rowling
+Fantasy,Magic,Wizards
+76
+Invisible Man
+Ralph Ellison
+Identity,Invisibility,Racism,Individualism,African American Literature,Existentialism,Oppression,Power,Society,Discrimination,Alienation,Self-Discovery,Symbolism,Harlem,Modernism,Politics,Freedom,Ideology,Surrealism,Social Critique
+77
+The Hobbit
+J.R.R. Tolkien
+Fantasy,Fiction,Novel
+78
+Lonesome Dove
+McCurty
+Western,Fiction,Cowboys,Novel
+79
+Diary of a wimpy kid
+Jeff Kinny
+Comedy,Fiction
+80
+Hatchet
+Gary Paulsen
+Fiction,Survival,Novel,Adventure,Wilderness
+81
+The Hungry Caterpillar
+Eric Carle
+Children�s Book,Growth,Counting,Food,Transformation,Butterfly,Learning,Colors,Days Of The Week,Classic Literature
+82
+LightBringer
+Pierce Brown
+Science Fiction
+83
+Odd Thomas
+Dean Koontz
+Supernatural Adventures,Spanning Mysteries,Rescues,And Eerie Encounters.
+84
+The Book Thief
+Markus Zusak
+Novel,Historical Fiction,WWII,Britain,Death,Literature,Survival
+85
+The Hunger games 
+Susan Collins 
+Action,Drama,Adventure,Science Fiction
+86
+The Master and Margarita
+Mikhail Bulgakov
+Novel,Satire,Fantasy Fiction
+87
+1984.0
+George Orwell
+Dystopian Fiction,Social Science Fiction,Political Fiction
+88
+Dissolution
+C.J. Sansom
+British,Historical Mystery,Religious Conflict,Lawyer,Hunchback
+89
+Hitchhikers Guide to the Galaxy
+Douglass Adams
+Science Fiction,Dry,Comedy
+90
+The Stolen Heir
+Holly Black
+Fantasy,Dark,Gothic,Magic,Identity
+91
+Jurassic Park
+Michael Crichton
+Science Fiction,Comics,Horror
+92
+the Hunger Games 
+Suzanne Collins
+Science Fiction,Dystopian,Novel,Survival
+93
+Eat And Run 
+Scott jurek 
+Biography,Cookbook,Diet Book
+94
+Alex Rider Point Blanc
+Anthony Horowitz
+Spy Fiction,Thriller
+95
+The Very Hungry Caterpillar
+Eric Carle
+Children,Picture Book,Fiction,Horror,Educational
+96
+1984.0
+George Orwell
+Science Fiction,Social Commentary,Political
+97
+Timeline
+Michael Crichton
+Sci-Fi,Time Travel
+98
+American Gods
+Neil Gaiman
+Fantasy,Mythology,Mystery,Philosophical,Action,Adventure
+99
+1984.0
+George Orwell
+Dystopia,Totalitarianism,Propaganda,Censorship,Political Fiction
+100
+Dune
+ Frank Herbert
+Science Fiction,Fiction,Fantasy,Classics,Novels,Space Opera,Adventure
+101
+Wonder
+R.J.Palacio
+Realistic Fiction,Contemporary,Friendship,School,Children
+102
+Ready Player One
+Ernest Cline
+Science Fiction,Novel,Dystopian,Fantasy
+103
+The Giver 
+Lois Lowry
+Dystopian Society,Novel,Deceptive,Sameness,Memories
+104
+Johnny Got His Gun
+Dalton Trumbo
+Fiction,Historical Fiction,War,Classic,Novel,Politics
+105
+The handmaids tale 
+Margaret atwood
+Dystopian,Fiction,Feminist
+106
+Lockdown
+Alexander Gordon Smith
+Horror,Action,Dystopian Thriller
+107
+Hitchhiker's Guide to the Galaxy
+Douglas Adams
+Science Fiction,Space,Comedy
+108
+Wuthering Heights
+Emily Bronte
+Fiction,Gothic,Tragedy,Novel,British,Romance
+109
+Assassin's Apprentice
+Robin Hobb
+Fantasy,Drama,Coming-of-age
+110
+A Clash of Kings
+George R. R. Martin
+High Fantasy,Medieval,ASOIAF,British,Worldbuilding
+111
+Ender's Game
+Orson Scott Card
+Science Fiction,Dystopian,Novel
+112
+How to Kill a Mockingbird
+Harper Lee
+Historical Fiction,Realistic Fiction,Novel,Classic
+113
+The Hobbit
+J.R.R. Tolkien
+Fantasy,Adventure,Novel,Quest,Dragons,Middle-earth,Magic,Friendship,Courage,Heroism,Classic Literature
+114
+Daisy Jones & The Six
+Taylor Jenkins Reid
+Music,80's,Rock & Roll,Fiction,Band
+115
+Thunderhead
+Neal Shusterman
+Young Adult,Fantasy,Dystopia,Science Fiction,Fiction
+116
+1984.0
+George Orwell
+Dystopian,Science Fiction,Political Fiction
+117
+Lord Of The Rings
+J.R.R. Tolkien
+Fantasy,Epic,Adventure,Battles
+118
+Let Them Lead
+John U. Bacon
+Nonfiction,Motivational,Leadership,Self-help,Michigan Hockey Team
+119
+Thrawn (Star Wars)
+Timothy Zahn
+Science Fiction,Star Wars,Novel,Adventure,Politics,War,Strategy,Military.
+120
+The Myth of Sisyphus
+Albert Camus
+Existentialism,Absurdism,Philosophy,French
+121
+The Hatchet
+Gary Paulsen
+Fiction,Survival,Adventure,Coming Of Age
+122
+Shadow of the Fox
+Julie Kagawa
+Japanese Mythology,Fantasy,Trilogy
+123
+Boy in the Stripe Pajamas
+John Boyne
+Historical Drama,Novel
+124
+Halo: The Fall of Reach
+Eric Nylund
+Science Fiction,Novel
+125
+What Are the Odds? From Crack Addict to CEO
+Mike Lindell
+Gambling,Addiction,Drug Abuse,Winning,Child Neglect,Learning,Political,Inspiration
+126
+The Great Gatsby
+F. Scott Fitzgerald
+Novel,Tragedy
+127
+One Flew Over the Cuckoo's Nest
+Ken Kesey
+Novel,Psychological Fiction,Medical Fiction
+128
+Jonathan Livingston Seagull
+Richard Bach
+Fiction,Self Reflection,Allegory
+129
+War Storm
+Victoria Aveyard
+Dystopian,Young Adult,Fantasy,Romance
+130
+Maze Runner
+James Dashner
+Science Fiction,Novel,Dystopian Fiction,Young Adult
+131
+Sun Tzu's Art of War
+Sun Tzu
+War,Realism,Wisdom,Novel,Chinese
+132
+Lord of the Flies
+William Golding
+Civilization,Human Nature,Fear,Democracy Or Dictatorship,Power And Corruption.
+133
+Firekeeper's Daughter
+Angeline Boulley
+Young Adult Literature,Mystery,Thriller,Novel
+134
+Instant Karma
+Marissa Meyer
+Beach,Romance,Young Adult,Enemies To Lovers,Summer
+135
+Annihilation
+Jeff VanderMeer
+Science Fiction,Horror,Thriller
+136
+Pride and Prejudice
+Jane Austen
+Romance,Social Class,Marriage,British Literature,Regency,Family
+137
+The Stranger
+Albert Camus
+Philosophical Novel,French Literature
+138
+Ender's Game
+Orson Scott Card
+Science Fiction,Military,American
+139
+Mortal Engines
+Phillip Reeve
+Science Fiction,Steampunk,Young Adult
+140
+Dragon Rider
+Cornelia Funke
+Fantasy,Novel,German
+141
+Eragon
+Christopher Polini
+Fiction,Magic,Dragon,Medieval
+142
+The Princess Bride
+William Goldman
+Fantasy,Novel,Suspense,Action,Romance,Adventure,Comedy,Medieval,Pirates,Giants,Princess,American
+143
+Ready Player One
+Ernest Cline
+Sci Fi,Dystopian,Action-adventure,Virtual Reality
+144
+Harry Potter
+J.K Rowling
+Science Fiction,British,Thriller
+145
+Kalman and Bayesian Filters in Python
+Roger R Labbe Jr
+Nonfiction,Computer Science,Signal Processing
+146
+Ten Timid Ghosts
+Jennifer O'Connell
+Spooky,Playful,Counting,Haunted House,Witch,Ghosts,Rhyme,Halloween,Light-hearted
+147
+Eragon
+Christopher Paolini
+Fantasy,Young Adult,Dragon Rider,Magic,Coming Of Age
+148
+Crier's War
+Nina Varela
+Young Adult,Fantasy,Romance
+149
+Harry Potter and the Prisoner of Azkaban
+JK Rowling
+Fantasy,Novel,Magic,British,Wizards
+150
+Magic Treehouse Dinosaurs Before Dark
+Mary Pope Osborne
+Fiction,Adventure,Time Travel
+151
+The Iliad
+Homer Translated by Stephen Mitchell
+Mythology,Ancient Greek,Epic Poetry,Heroic Saga
+152
+House of Leaves
+Mark Z. Danielewski
+Fiction,Mystery,Novel
+153
+The Night Before Christmas
+Clement C. Moore
+Holidays,Nostalgia,Cold And Warmth.
+154
+Outliers
+Malcolm Gladwell
+NonFiction,Novel,Canadian
+155
+Frankenstein
+Mary Shelley
+Horror,Science Fiction,Novel,Monster,Gothic
+156
+The Way of Kings
+Brandon Sanderson
+Science Fiction,Self-reflection,Novel,Medieval,Powers/magic
+157
+Dune
+Frank Herbert
+Science Fiction,Political,Drama,Novel
+158
+Fahrenheit 451
+Ray Bradbury
+Dystopian,Novel,Classic,Political
+159
+Animal Farm
+George Orwell
+Political Allegory,Dystopia,Totalitarianism,Soviet Union,Revolution,Power And Corruption,Propaganda,Communism,Class Struggle
+160
+IT
+Stephen King
+Fiction,Horror,Novel
+161
+Red Rising 
+Pierce Brown
+Science Fiction,Dystopian,Political Thriller,Rebellion,Novel,Adventure
+162
+Do You Remember Being Born?
+Sean Michaels
+Poetry,Science Fiction,Novel,Artificial Intelligence
+163
+Miracle in the Andes
+Nando Parrado
+Action,Novel,Plane Crash,Rugby,Sports,Survival
+164
+Catcher In The Rye
+J.D. Salinger
+Coming-of-Age,Classic Novel,Psychological,Teen Angst
+165
+Frost
+M. P. Kozlowsky
+Science Fiction,Dystopian,In The Future
+166
+If you give a mouse a cookie 
+laura numeroff
+Children's Book,Picture Book,Cause And Effect,Humor
+167
+Prince Caspian
+C. S. Lewis
+Fantasy,Adventure,Novel,Faith,Courage,Justice,British,Good Vs. Evil,Spiritual Obedience,Self-Sacrifice,Joy
+168
+Fairytale
+Stephen King
+Horror,Eldritch,Fantasy,Puppy
+169
+Ella Minnow Pea
+Mark Dunn
+Literary Fiction,Fable
+170
+Feed
+M.T. Andersone
+Science Fiction,Dystopian,Satire
+171
+Red Rising
+Pierce Brown
+Science Fiction,Rebellion,Class Struggle,Hierarchy
+172
+The Miseducation of Cameron Post
+Emily Danforth
+Romance,Coming-of-age,Melodrama
+173
+The Hobbit
+J.R.R. Tolkien
+Fantasy,Novel
+174
+The Maze Runner
+James Dashner
+Dystopian,Science Fiction,Survival,Labyrinth,Young Adult
+175
+The Boys in the Boat
+Daniel James Brown
+Nonfiction,Biography,Historical,Sports
+176
+Green eggs and ham
+Dr Suess
+Fiction,Kids Book,Funny,Good Message
+177
+IT
+Stephen King
+Horror
+178
+The Great Gatsby
+F. Scott Fitzgerald
+American Dream,Romance,Drama,Wealth,New York City,Roaring 20s,Mystery
+179
+Dune
+Frank Herbert
+Sci Fi
+180
+American Psycho
+Bret Easton Ellis
+Horror,Fiction,Thriller,New York
+181
+The Catcher in the Rye
+J.D. Sallinger
+Comedy,Drama,Novel,Coming Of Age
+182
+Frankenstein
+Marry Shelly
+Gothic Novel,Horror Fiction,Science Fiction
+183
+The Martian
+Andy Weir
+Science Fiction,Novel,Space,Adventure
+184
+All In
+Jennifer Lynn Barnes
+Mystery,Murder Mystery,Young Adult
+185
+Exploring the World of Lucid Dreaming
+Stephen LaBerge
+Informational,Lucid Dreaming,Dream,Sleep,Self-improvement
+186
+Misery
+Stephen King
+Horror,Novel,Eerie,Snowy
+187
+The Hero Code
+Admiral William H. McRaven
+Courage,Humility,Sacrifice,Integrity,Compassion,Perseverance,Duty,Hope,Humor,And Forgiveness
+188
+Fahrenheit 451
+Ray Badbury
+Dystopian,Novel,Banned,Censorship,Conformity
+189
+Born a Crime
+Trevor Noah
+Biography,Humor
+190
+Stinky Steve: Book One - a Minecraft Mishap
+P. T. Evans
+"Comedy",Fiction,Action,Inspiring
+191
+The Wandering Inn
+Pirateaba
+Fiction,Fantasy,LitRPG,Adventure
+192
+Artemis Fowl
+Eoin Colfer
+Fantasy,Novel,Adventure,Action,Young Adult,Irish,Heist
+193
+One Hand Jerking
+Paul Krassner
+Comedy,Politics,Social Commentary,Culture
+194
+Twilight
+Stephenie Meyer
+Young Adult,Fiction,Romance,Supernatural
+195
+Hatchet
+Gary Paulsen
+Novel,Young Adult Literature,Adventure Fiction
+196
+A Court of Mist and Fury
+Sarah J. Maas
+Fantasuy
+197
+The Giving Tree
+Shel Silverstein
+Morals,Fiction,Children,Short Story
+198
+BOMB
+Steve Sheinkin
+Nonfiction,History,Biography,World War II,Science
+199
+Warcross
+Marie Lu
+Science Fiction,Novel,Romance,Mystery,Dystopia,Fiction
+200
+How To Seize a Dragon's Jewel
+Cressida Cowell
+Fiction,Dragons,Vikings,Proving Oneself
+201
+Perc Jackson The Lightning Thief
+Rick Riordan
+Fantasy,Greek Mythology,Young-adult,American,Action
+202
+Ask Iwata
+Hobonichi
+Biography,Business,Leadership,Nonfiction,Video Games
+203
+A Pickle for the Knowing Ones
+Timothy Dexter
+Bad
+204
+Percy Jackson
+Rick Riordan
+Fiction
+205
+1984.0
+George Orwell
+Fiction,British,Dystopian,Totalitarian,Novel
+206
+Ready Player One 
+Ernest Cline
+Science Fiction,Action,Adventure Novel,VR,American
+207
+Railhead
+Phillip Reeve
+Science Fiction,Novel,Steampunk
+208
+Hatchet
+Gary Paulsen
+Novel
+209
+Frankenstein
+Mary Shelby
+Monster,Creation,Science Fiction
+210
+Miss Peregrine's Home for Peculiar Children
+Ransom Riggs 
+Science Fiction,Fantasy/adventure,Horror,Mystery
+211
+Count of Monte Christo
+Alexandre Dumas
+Action,Fiction,Revenge Tale,French,Character-Driven
+212
+The Steel Wave
+Jeff Shaara
+Historical Fiction
